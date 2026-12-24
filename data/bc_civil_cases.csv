@@ -1,34 +1,97 @@
 Court Location,File Number,Classification,Style of Cause,Electronic Docs,Date Opened,Scraped At
+Abbotsford Law Courts,11058,Supreme-Foreclosure,"VWR CAPITAL CORP. vs TEJA, Arminder",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Abbotsford Law Courts,26934,Provincial-Small Claims,"MODISH CONSTRUCTION LTD. vs ZANDERS, Susan",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Cranbrook Law Courts,35036,Supreme-Probate,"LARSEN, Brett vs BANTA, Ray",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Golden Law Courts,8435,Supreme-Probate,"ROTTER, Frederika vs STRAWCZYNSKI, Krystyna",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Golden Law Courts,8436,Supreme-Probate,"BOWMAR, Peter vs RESCORLA, Robyn",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Kamloops Law Courts,66409,Supreme-Supreme Civil (General),NORTHWOODS INN RESTAURANT LTD. vs,YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Kamloops Law Courts,66412,Supreme-Supreme Civil (General),"HAMELOCK, Tanya vs LUTE, Edward",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Kelowna Law Courts,149361,Supreme-Probate,"MOSTARDI, Anthony vs MOSTARDI, Thomas",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Nelson Law Courts,24461,Supreme-Probate,"WOOD, Tina vs GRAY, Norma",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Nelson Law Courts,24462,Supreme-Probate,"TOPPING, Alyson vs JOHNSON, Christopher",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+New Westminster Law Courts,20821,Provincial-Small Claims,CUBWAVE MEDIA CORP. vs SUNGIVEN FOODS CANADA INC.,YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+New Westminster Law Courts,265885,Supreme-Supreme Civil (General),"HAJDU, Attila vs INSURANCE CORPORATION OF BRITISH COLUMBIA",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+New Westminster Law Courts,265886,Supreme-Supreme Civil (General),"HERON, Paul vs KINGSTAR CORE FUND I GP INC.",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+New Westminster Law Courts,265887,Supreme-Supreme Civil (General),GENUINE LEARNING ACADEMY FOUNDATION vs COMPOUNDED LEARNING ACHIEVEMENT EDUCATION GROUP INC.,YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+New Westminster Law Courts,265888,Supreme-Supreme Civil (General),"THANDI, Gurjinder vs SAHOTA, Susan",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+New Westminster Law Courts,265889,Supreme-Supreme Civil (General),"OLSON, Alysha vs PARMILON HEALTH INC.",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Penticton Law Courts,52980,Supreme-Probate,"ARMSTRONG, Lee Ann vs PEGG, Glen",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Port Coquitlam Law Courts,01019,Supreme-Supreme Civil (General),"AMEX BANK OF CANADA vs BAHIA, Mandeep",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Port Coquitlam Law Courts,21867,Provincial-Small Claims,"AMEX BANK OF CANADA vs LANDAVERDE MIRANDA, Susana",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Port Coquitlam Law Courts,21868,Provincial-Small Claims,"ACTIVE HEAT LTD. vs LATEV, Todor Bogdanov",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Powell River Law Courts,3168,Supreme-Probate,"DROPE, William vs DROPE, Patricia",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Robson Square Provincial Court,2682651,Provincial-Small Claims,"AMEX BANK OF CANADA vs ATKINSON, Gabriel",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Robson Square Provincial Court,2682653,Provincial-Small Claims,"MALIK, Zunaira vs NGUYEN, Thi",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Surrey Provincial Court,95868,Provincial-Small Claims,"A- CLASS ELECTRIC LTD. vs DHALIWAL, Surinder",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Surrey Provincial Court,95869,Provincial-Small Claims,"PALANSKY, Seth vs RISE CPA INC.",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Surrey Provincial Court,95870,Provincial-Small Claims,"KHAN, Liaquat vs PRASAR, Khusminder",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,263855,Supreme-Probate,"FINDLAY, Brent vs FINDLAY, Annie",NO,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,263856,Supreme-Probate,"POP, Veronka vs POP, Nicolae",NO,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,263857,Supreme-Probate,"PERRON, David vs PERRON, Janet",NO,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,263858,Supreme-Probate,"JENSEN, Lars vs JENSEN, Erik",NO,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,263859,Supreme-Probate,"SHOEMAKER, Trevor vs SHOEMAKER, Marnie",NO,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269641,Supreme-Supreme Civil (General),LINKTOP DEVELOPMENT LTD. vs MIKE GERIC CONSTRUCTION LTD.,YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Vernon Law Courts,59679,Supreme-Bankruptcy,"GOTH AND COMPANY LTD. vs MILENOVIC, Dragan",YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
+Victoria Law Courts,2618157,Supreme-Supreme Civil (General),1382055 B.C. LTD. vs 1318296 B.C. LTD.,YES,2026-12-24,2026-12-24T23:17:58.890007+00:00
 Abbotsford Law Courts,11049,Supreme-Supreme Civil (General),"WNUK, Stanley vs WNUK, Christopher",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Abbotsford Law Courts,11050,Supreme-Supreme Civil (General),"SINGH, Simarjit vs PRO- FORMANCE INTERMODAL INC.",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Abbotsford Law Courts,11051,Supreme-Supreme Civil (General),"SINGH, Kulwinder vs PRO- FORMANCE INTERMODAL INC.",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Abbotsford Law Courts,11053,Supreme-Probate,"DAHLEN, Melissa vs GOOD, Terry",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Abbotsford Law Courts,11054,Supreme-Supreme Civil (General),"PINE GROVE COMMUNITY CLUB vs DOE #3, John",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Abbotsford Law Courts,26931,Provincial-Small Claims,"BINYAMIN, Nishal Tabita vs SAYAN KITCHEN CABINETS LTD.",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Abbotsford Law Courts,26932,Provincial-Small Claims,"CAVOURAS, Gregory vs WEBSTER, Derek",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Abbotsford Law Courts,26933,Provincial-Small Claims,"AMEX BANK OF CANADA vs ARYA, Arya",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Chilliwack Law Courts,28968,Supreme-Probate,"WICKS, Stephen vs WICKS, Ryland",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Chilliwack Law Courts,28969,Supreme-Probate,"LACEY, Nellie vs MALLOCH, Judith-Anne",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Chilliwack Law Courts,41654,Supreme-Supreme Civil (General),CANADIAN BUILDERS & CONTRACTORS SUPPLY ULC vs AFFORDABLE QUALITY ROOFING LTD.,YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Chilliwack Law Courts,41655,Supreme-Foreclosure,ARMADA MORTGAGE CORPORATION vs ALL TENANTS AND OCCUPIERS OF THE LANDS,YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Chilliwack Law Courts,41656,Supreme-Supreme Civil (General),"ABC SUPPLY CO. INC. vs KAUR, Rajwinder",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Chilliwack Law Courts,41953,Supreme-Supreme Civil (General),"GALANDIE, Darlene vs PROKOPETZ, Sherry",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Cranbrook Law Courts,35033,Supreme-Probate,"OWENS, Amy vs THORBURN, Larry",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Cranbrook Law Courts,35034,Supreme-Probate,"SOSNOWSKI, Monty vs CUNLIFFE, John",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
-Cranbrook Law Courts,35035,Supreme-Probate,"MACARTHUR, William vs MACARTHUR, Donald",NO,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Cranbrook Law Courts,35035,Supreme-Probate,"MACARTHUR, William vs MACARTHUR, Donald",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Fort St John Law Courts,27739,Supreme-Supreme Civil (General),"BLOOR, Dennis vs BLOOR, Ryan",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Golden Law Courts,8433,Supreme-Probate,"HARRISON, Dale vs HARRISON, Patricia",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Golden Law Courts,8434,Supreme-Probate,"DAVISS, Dorothy vs RANGER, Mary",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Kamloops Law Courts,21226,Supreme-Probate,"NICHOLSON, Paddy vs PRATT, Christopher",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Kamloops Law Courts,66402,Supreme- Enforcement/Legislated Statute,"COLUMBIA PROPERTY MANAGEMENT L vs KEOUGH, Michael",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Kelowna Law Courts,149351,Supreme-Supreme Civil (General),APLIN & MARTIN CONSULTANTS LTD vs URBAN OPTIONS PLANNING CORP,YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Kelowna Law Courts,149352,Supreme-Supreme Civil (General),"NYCHKA, Melvin vs WATSON, Ruth",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Kelowna Law Courts,149353,Provincial-Small Claims,"EBY, James vs MCISAAC, Kevin",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Kelowna Law Courts,149354,Supreme-Supreme Civil (General),"SEVERIN, Tammy-Lynn vs INDUSTRIAL ALLIANCE INSURANCE AND FINANCIAL SERVICES INC.",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Kelowna Law Courts,149356,Supreme-Probate,"ROYAL TRUST CORPORATION OF CANADA vs PATIK, Josef",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Kelowna Law Courts,149359,Supreme-Probate,"CRAMER, Daniel vs CRAMER, Joan",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Kelowna Law Courts,149360,Supreme-Probate,"LYALL, Steven vs LYALL, Brian",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Kelowna Law Courts,149362,Provincial-Small Claims,"PRO BUILDERS SUPPLY LTD. vs GARCIA, Jehova",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Nanaimo Law Courts,105877,Provincial-Small Claims,1448693 BC LTD vs FORTISBC ENERGY INC,YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Nanaimo Law Courts,105878,Supreme-Probate,"COBB, Jaclyn vs COBB, Vivian",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Nanaimo Law Courts,105879,Supreme-Probate,"GITTINGER, Peter vs GITTINGER, Helmut",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Nanaimo Law Courts,105880,Supreme-Probate,"SHYMANSKI, Bonita vs NELSON, Kenneth",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Nanaimo Law Courts,105881,Supreme- Enforcement/Legislated Statute,"LYNE, Lorina vs TENNISON, Darian",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Nanaimo Law Courts,105912,Provincial-Small Claims,"STYLES, Meghan vs DUBOIS, Wanda",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Nanaimo Law Courts,105913,Provincial-Small Claims,"CAMPBELL, Brandyn vs FOUR ACE HOSPITALITY GROUP",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 New Westminster Law Courts,20820,Provincial-Small Claims,VELOCITY CRANES LTD. vs RBI FORMING LTD.,YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 New Westminster Law Courts,265755,Supreme-Supreme Civil (General),"SAHOTA, Manjit vs SAHOTA, Joginder",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 New Westminster Law Courts,265756,Supreme-Supreme Civil (General),"SYED, Zulfikar Ali vs YAS FOODS LTD.",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 New Westminster Law Courts,265879,Supreme-Supreme Civil (General),"COASTLINE DRAINAGE AND SITE SERVICES LTD. vs PAK, Vladislav",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 New Westminster Law Courts,265880,Supreme-Supreme Civil (General),"1483331 B.C. LTD. vs SINGH GILL, Humkirat",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 New Westminster Law Courts,265881,Supreme-Supreme Civil (General),APLIN & MARTIN CONSULTANTS LTD vs 1358988 BC LTD.,YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
-New Westminster Law Courts,266185,Supreme-Supreme Civil (General),"HALLGATE, Deuon vs ATIRA PROPERTY MANAGEMENT",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+New Westminster Law Courts,265882,Supreme-Supreme Civil (General),"JAN SKREBSKY, Peter vs TRUE CONSTRUCTIBLE SOLUTIONS LTD",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+New Westminster Law Courts,265883,Supreme-Supreme Civil (General),"HILL, Margot vs OSL GROUP LIMITED",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+New Westminster Law Courts,265884,Supreme-Supreme Civil (General),"HILL, Tiena vs SIMPSON, Claudia",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+New Westminster Law Courts,266185,Supreme-Supreme Civil (General),"HALLGATE, Devon vs ATIRA PROPERTY MANAGEMENT",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 New Westminster Law Courts,29040,Supreme-Probate,"DEOL, Ranjot vs DEOL, Kamaljit",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 North Vancouver Provincial Court,2629613,Provincial-Small Claims,"MILANI PLUMBING HEATING & AIR CONDITIONING LTD. vs STANLEY, Ronald",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Penticton Law Courts,52936,Provincial-Small Claims,"GARRETT, Tianna Charrise vs 1302164 B.C. LTD DBA PENTICTON HONDA",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Penticton Law Courts,52978,Supreme-Probate,"WOODD, Lawrence vs WOODD, Linda",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Port Coquitlam Law Courts,01016,Supreme-Probate,"ROYAL TRUST CORPORATION OF CANADA vs PICKRELL, Sharon",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Port Coquitlam Law Courts,01018,Supreme-Probate,"MCINTOSH, Fraser vs DINSMORE, Georgina",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Port Coquitlam Law Courts,21864,Provincial-Small Claims,"AMEX BANK OF CANADA vs POZZOLO, Stefano",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Prince George Law Courts,2667757,Supreme-Probate,"LINDSAY, Darren vs LINDSAY, Wallace",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Prince George Law Courts,2667758,Supreme-Probate,"LINDSAY, Darren vs LINDSAY, Wanda",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Provincial Court,8437,Provincial-Small Claims,"THE OWNERS, STRATA PLAN EPS 9198 vs HUTCHESON & CO. CHARTERED PROFESSIONAL ACCOUNTANTS LLP",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Richmond Provincial Court,32095,Provincial-Small Claims,"KEATON CHIU, DOING BUSINESS AS FULSI FX vs DNR-PRODUCTIONS EVENTS INC.",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Richmond Provincial Court,32096,Provincial-Small Claims,"HSWEN, Yulin vs ATLAS VAN LINES, INC.",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Robson Square Provincial Court,2682638,Provincial-Small Claims,"ZHANG, Linyan vs CIRA HIGH SCHOOL INC.",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Robson Square Provincial Court,2682639,Provincial-Small Claims,"AMEX BANK OF CANADA vs SUITE, Brian",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Robson Square Provincial Court,2682640,Provincial-Small Claims,"COLLABRIA FINANCIAL SERVICE INC. vs ILIESCU, Samuel",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
@@ -40,12 +103,17 @@ Robson Square Provincial Court,2682645,Provincial-Small Claims,"BANK OF MONTREAL
 Robson Square Provincial Court,2682646,Provincial-Small Claims,SUNNYSIDE KITCHEN AND BATH LTD. vs VPAC CONSTRUCTION GROUP LTD.,YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Robson Square Provincial Court,2682647,Provincial-Small Claims,"TRUONG, Selena vs CULLEN, Selina",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Robson Square Provincial Court,2682648,Provincial-Small Claims,"AMEX BANK OF CANADA vs KAMENSEK, Dalton",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Robson Square Provincial Court,2682650,Provincial-Small Claims,SALUS & VENUS HEALTH AND BEAUTY LAB INC. vs FLOORSPACE COMMERCIAL INC.,YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Rossland Law Courts,16810,Supreme-Probate,"LAROCHELLE, Connie vs LAROCHELLE, Pauline",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Surrey Provincial Court,95809,Provincial-Small Claims,"SUGARMAN, Sharna vs OPENSHAW, Kathleen",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Surrey Provincial Court,95864,Provincial-Small Claims,"AMEX BANK OF CANADA vs SINGH, Arshnoor",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Surrey Provincial Court,95866,Provincial-Small Claims,TRU MEN CONSTRUCTIONS LTD. vs ZIB CONSTRUCTION LTD.,YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Terrace Law Courts,23013,Supreme-Probate,"WATSON, Lawrence vs HARVEY, Robert",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Vancouver Law Courts,260586,Supreme- Enforcement/Legislated Statute,"LAUREN, Peter vs",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Vancouver Law Courts,260747,Supreme-Bankruptcy,"E. SANDS & ASSOCIATES INC. vs SIMPSON, Patricia",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,260748,Supreme-Bankruptcy,"E. SANDS & ASSOCIATES INC. vs WOOLF, Jeremy",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,260749,Supreme-Bankruptcy,"BREAULT SMELT & ASSOCIATES INC. vs GILL, Nirmal",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,260750,Supreme-Bankruptcy,D. MANNING & ASSOCIATES INC. VS SMASH AND TESS DREAMWEAR INC. vs SMASH AND TESS DREAMWEAR INC.,YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Vancouver Law Courts,261598,Supreme-Foreclosure,"1478405 B.C. LTD. vs NGUYEN, Tran",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Vancouver Law Courts,261606,Supreme-Foreclosure,BANK OF MONTREAL vs KAYDON HOLDING LTD.,YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Vancouver Law Courts,261607,Supreme-Foreclosure,BANK OF MONTREAL vs CHERRYCREST INC.,YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
@@ -56,17 +124,21 @@ Vancouver Law Courts,263829,Supreme-Probate,"LEE, Dana vs LEE, Ngoane",NO,2026-1
 Vancouver Law Courts,263830,Supreme-Probate,"YAREMUS, Aaron vs HUNTER, Gwendolyn",NO,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Vancouver Law Courts,263831,Supreme-Probate,"WINRAM, Diane vs OWEN, Alexander",NO,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Vancouver Law Courts,263832,Supreme-Probate,"SHOOK, Lynn vs DILWORTH, Agnes",NO,2026-12-23,2026-12-23T23:36:14.321124+00:00
-Vancouver Law Courts,263833,Supreme-Probate,"BARLETT, Shidan vs BARLETT, John",NO,2026-12-23,2026-12-23T23:36:14.321124+00:00
-Vancouver Law Courts,263834,Supreme-Probate,"SCHROTER, Eric vs BOYCE, Susan",NO,2026-12-23,2026-12-23T23:36:14.321124+00:00
-Vancouver Law Courts,263835,Supreme-Probate,"WALKER, Scott vs WALKER, Dennis",NO,2026-12-23,2026-12-23T23:36:14.321124+00:00
-Vancouver Law Courts,263836,Supreme-Probate,"O'KRANE, Susan vs MORRIS, Winnifred",NO,2026-12-23,2026-12-23T23:36:14.321124+00:00
-Vancouver Law Courts,263837,Supreme-Probate,"MURAO, Koji vs MATSUZAKI, Robert",NO,2026-12-23,2026-12-23T23:36:14.321124+00:00
-Vancouver Law Courts,263838,Supreme-Probate,"MYNETT, Gary vs MYNETT, David",NO,2026-12-23,2026-12-23T23:36:14.321124+00:00
-Vancouver Law Courts,263839,Supreme-Probate,"BIRK, Brian vs RIEHL, Martin",NO,2026-12-23,2026-12-23T23:36:14.321124+00:00
-Vancouver Law Courts,263840,Supreme-Probate,"HSIAO, Te-Feng vs CHEN, Chin-Chih",NO,2026-12-23,2026-12-23T23:36:14.321124+00:00
-Vancouver Law Courts,263841,Supreme-Probate,"MURRAY, Alainna vs MURRAY, Jeffrey",NO,2026-12-23,2026-12-23T23:36:14.321124+00:00
-Vancouver Law Courts,263842,Supreme-Probate,"WONG, Pick vs YUNG, Rebecca",NO,2026-12-23,2026-12-23T23:36:14.321124+00:00
-Vancouver Law Courts,263843,Supreme-Probate,"CARR, Stephen vs STONE, Mary",NO,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Vancouver Law Courts,263833,Supreme-Probate,"BARLETT, Shidan vs BARLETT, John",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Vancouver Law Courts,263834,Supreme-Probate,"SCHROTER, Eric vs BOYCE, Susan",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Vancouver Law Courts,263835,Supreme-Probate,"WALKER, Scott vs WALKER, Dennis",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Vancouver Law Courts,263836,Supreme-Probate,"O'KRANE, Susan vs MORRIS, Winnifred",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Vancouver Law Courts,263837,Supreme-Probate,"MURAO, Koji vs MATSUZAKI, Robert",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Vancouver Law Courts,263838,Supreme-Probate,"MYNETT, Gary vs MYNETT, David",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Vancouver Law Courts,263839,Supreme-Probate,"BIRK, Brian vs RIEHL, Martin",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Vancouver Law Courts,263840,Supreme-Probate,"HSIAO, Te-Feng vs CHEN, Chin-Chih",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Vancouver Law Courts,263841,Supreme-Probate,"MURRAY, Alainna vs MURRAY, Jeffrey",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Vancouver Law Courts,263842,Supreme-Probate,"WONG, Pick vs YUNG, Rebecca",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Vancouver Law Courts,263843,Supreme-Probate,"CARR, Stephen vs STONE, Mary",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Vancouver Law Courts,263849,Supreme-Probate,"LEUNG, Tedmond vs LEUNG, Christopher",NO,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,263850,Supreme-Probate,"THE CANADA TRUST COMPANY vs MEADES, James",NO,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,263851,Supreme-Probate,"SOUVANNARATH, Sourasith vs SOUVANNARATH, Somphone",NO,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,263852,Supreme-Probate,"CHAN, Chun-Hsia vs CHAN, Huo",NO,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Vancouver Law Courts,269577,Supreme-Supreme Civil (General),"PAOLONE, Richard vs 1561860 B.C. LTD.",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Vancouver Law Courts,269578,Supreme-Supreme Civil (General),"BASTION DEVELOPMENT CORPORATION vs AMAZON CANADA FULFILMENT SERVICES, ULC",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Vancouver Law Courts,269581,Supreme-Supreme Civil (General),SIGNIA CONSTRUCTION LTD. vs EURO-CAN MARBLE AND GRANITE LTD.,YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
@@ -75,18 +147,35 @@ Vancouver Law Courts,269583,Supreme-Supreme Civil (General),"CAPITAL ONE BANK (C
 Vancouver Law Courts,269584,Supreme-Supreme Civil (General),"CAPITAL ONE BANK (CANADA BRANCH) vs GARDNER, Shelley",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Vancouver Law Courts,269587,Supreme-Supreme Civil (General),PRESLEY INVESTMENTS INC. vs NATIVE CANADA FOOTWEAR LTD.,YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Vancouver Law Courts,269588,Supreme-Supreme Civil (General),BUKCHIGO JANGGUCHIGO KOREAN RESTAURANT LTD. vs LLOYD'S UNDERWRITERES,YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Vancouver Law Courts,269589,Supreme-Supreme Civil (General),FULCRUM CAPITAL PARTNERS INC. vs 0956867 B.C. LTD.,YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Vancouver Law Courts,269591,Supreme-Supreme Civil (General),554305 B.C. LTD vs 88 TEA LTD.,YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Vancouver Law Courts,269594,Supreme-Supreme Civil (General),1222744 BC LTD. vs LINDSAY KENNEY LLP,YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Vancouver Law Courts,269598,Supreme-Supreme Civil (General),"CHANG, San vs WU, Corttinia",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Vernon Law Courts,53350,Provincial-Small Claims,WUERZ INSTALLATION INC vs THE TILE GUY FLOORING INC,YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Vernon Law Courts,54983,Supreme-Probate,"RACHER, Judy vs RACHER, James",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Victoria Law Courts,261538,Supreme-Probate,"BERG, Catherine vs BERG, Dean",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Victoria Law Courts,261540,Supreme-Probate,"KIRBY, Shana vs WILLIAMS, Lavern",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Victoria Law Courts,2618150,Supreme-Supreme Civil (General),"COLEBANK, Melissa vs BENTALLGREENOAK (CANADA) GP LTD",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Victoria Law Courts,2618151,Supreme-Supreme Civil (General),"MOORE, Stacey vs TOP DOWN INVESTMENTS INC.",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Victoria Law Courts,2618152,Supreme-Supreme Civil (General),"DIRECTOR OF CIVIL FORFEITURE vs IVERSON, Jeffrey",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Victoria Law Courts,2618153,Supreme-Bankruptcy,"C.E. CRAIG & ASSOCIATES INC. vs REYES, Roderick",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Victoria Law Courts,2618154,Supreme-Supreme Civil (General),"WESTSEA CONSTRUCTION LTD. vs DHIR, Amit",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Victoria Law Courts,2618155,Supreme-Supreme Civil (General),"CAPITAL CITY TALLY-HO AND SIGHTSEEING COMPANY (1980) LTD. vs ASRIYARATNE, Charith",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Victoria Law Courts,2618156,Supreme-Supreme Civil (General),"ARSCOTT, Lori vs CLARK, Gordon",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Victoria Law Courts,2618210,Supreme- Enforcement/Legislated Statute,DIRECTOR OF EMPLOYMENT STANDARDS vs STAGEWEST HOSPITALITY WINERY GENERAL PARTNER CORP,YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Victoria Law Courts,2618211,Supreme- Enforcement/Legislated Statute,DIRECTOR OF EMPLOYMENT STANDARDS vs STAGEWEST HOSPITALITY WINERY GENERAL PARTNER CORP,YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Victoria Law Courts,2618213,Supreme- Enforcement/Legislated Statute,"WANG, Anke vs RENNIE, Lydia",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
+Victoria Law Courts,2618216,Supreme- Enforcement/Legislated Statute,"DIRECTOR OF EMPLOYMENT STANDARDS vs SINGH, Rupinder",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Victoria Law Courts,2618217,Supreme- Enforcement/Legislated Statute,DIRECTOR OF EMPLOYMENT STANDARDS vs ARK INTERIORS INC.,YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Victoria Law Courts,2618218,Supreme- Enforcement/Legislated Statute,DIRECTOR OF EMPLOYMENT STANDARDS vs ARK INTERIORS INC.,YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Victoria Law Courts,2618219,Supreme- Enforcement/Legislated Statute,DIRECTOR OF EMPLOYMENT STANDARDS vs CNPC POWDER NORTH AMERICA INC,YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Victoria Law Courts,2618220,Supreme- Enforcement/Legislated Statute,DIRECTOR OF EMPLOYMENT STANDARDS vs CNPC POWDER NORTH AMERICA INC,YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Victoria Law Courts,2618221,Supreme- Enforcement/Legislated Statute,"DIRECTOR OF EMPLOYMENT STANDARDS vs NAJAFI, Reza",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Victoria Law Courts,2618222,Supreme- Enforcement/Legislated Statute,"DIRECTOR OF EMPLOYMENT STANDARDS vs HWANG, Jeong",YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Victoria Law Courts,2618223,Supreme- Enforcement/Legislated Statute,DIRECTOR OF EMPLOYMENT STANDARDS vs POWER HOUSE PAINTING LTD,YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Victoria Law Courts,2618224,Supreme- Enforcement/Legislated Statute,DIRECTOR OF EMPLOYMENT STANDARDS vs POWER HOUSE PAINTING LTD,YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Victoria Law Courts,2618225,Supreme- Enforcement/Legislated Statute,DIRECTOR OF EMPLOYMENT STANDARDS vs KETO CAVEMAN CAFE LTD,YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
+Victoria Law Courts,2618226,Supreme- Enforcement/Legislated Statute,HIS MAJESTY THE KING IN RIGHT OF THE PROVINCE OF BRITISH COLUMBIA vs EVOCO FOODS INC.,YES,2026-12-23,2026-12-24T23:17:58.890007+00:00
 Victoria Law Courts,262190,Provincial-Small Claims,"AMEX BANK OF CANADA vs SHINABA, Antoinette",YES,2026-12-23,2026-12-23T23:36:14.321124+00:00
 Abbotsford Law Courts,11035,Supreme-Supreme Civil (General),"BRAR, Gurcharan vs REDSTONE TRANSPORT LTD",YES,2026-12-22,2026-12-23T23:36:14.321124+00:00
 Abbotsford Law Courts,11037,Supreme-Probate,"VENUS, Chelsea vs VENUS, Simon",YES,2026-12-22,2026-12-23T23:36:14.321124+00:00
@@ -111,6 +200,7 @@ Chilliwack Law Courts,28967,Supreme-Probate,"MICHAEL, Tiffany vs MICHAEL, Perry"
 Courtenay Law Courts,03236,Provincial-Small Claims,SW SQUARED CONTRACTING LTD. vs CENTRAL BUILDERS SUPPLY COURTENAY GP INC.,YES,2026-12-22,2026-12-23T23:36:14.321124+00:00
 Courtenay Law Courts,10022,Supreme-Probate,"AGAR, Laveada vs AGAR, Nancy",YES,2026-12-22,2026-12-22T23:36:53.695725+00:00
 Courtenay Law Courts,10023,Supreme-Probate,"CALDERWOOD, Shawna vs LITTLE, Cyril",YES,2026-12-22,2026-12-22T23:36:53.695725+00:00
+Courtenay Law Courts,11115,Supreme-Supreme Civil (General),"BENCHMARK RENOVATIONS LTD. vs SUTTON, Mark",YES,2026-12-22,2026-12-24T23:17:58.890007+00:00
 Cranbrook Law Courts,35031,Supreme-Probate,"HAMMERLINDL, Jan vs THOMPSON, James",YES,2026-12-22,2026-12-23T23:36:14.321124+00:00
 Creston Law Courts,35032,Provincial-Small Claims,"SCHMIDT, Randie-Lynn vs STAPLE, Casey",YES,2026-12-22,2026-12-22T23:36:53.695725+00:00
 Duncan Law Courts,24230,Supreme-Probate,"GOLISH, Johnathan vs GOLISCH, Charles",YES,2026-12-22,2026-12-23T23:36:14.321124+00:00
@@ -121,6 +211,12 @@ Golden Law Courts,8431,Supreme-Probate,"DOVAUO, Brian vs DOVAUO, Trevor",YES,202
 Golden Law Courts,8432,Supreme-Probate,"HOFFOS, Donna vs HOFFOS, Barry",YES,2026-12-22,2026-12-22T23:36:53.695725+00:00
 Kamloops Law Courts,21224,Supreme-Probate,"EAGLES, Carolyn vs OWENS, Ethel",YES,2026-12-22,2026-12-22T23:36:53.695725+00:00
 Kamloops Law Courts,21225,Supreme-Probate,"ARMSTRONG, Amber vs ARMSTRONG, Margaret",YES,2026-12-22,2026-12-23T23:36:14.321124+00:00
+Kamloops Law Courts,66403,Supreme-Foreclosure,NATIONAL BANK OF CANADA vs ALL TENANTS OR OCCUPIERS OF THE SUBJECT LANDS AND PREMISES,YES,2026-12-22,2026-12-24T23:17:58.890007+00:00
+Kamloops Law Courts,66406,Supreme-Supreme Civil (General),"ROYAL BANK OF CANADA vs RAVANERA, Russell",YES,2026-12-22,2026-12-24T23:17:58.890007+00:00
+Kamloops Law Courts,66407,Supreme-Supreme Civil (General),"ROYAL BANK OF CANADA vs LOYD, Daren",YES,2026-12-22,2026-12-24T23:17:58.890007+00:00
+Kamloops Law Courts,66408,Supreme-Supreme Civil (General),"ROYAL BANK OF CANADA vs BISNATHSING, Puneeta",YES,2026-12-22,2026-12-24T23:17:58.890007+00:00
+Kamloops Law Courts,66410,Supreme-Supreme Civil (General),"ROYAL BANK OF CANADA vs NGUYEN, Nhu",YES,2026-12-22,2026-12-24T23:17:58.890007+00:00
+Kamloops Law Courts,66411,Supreme-Supreme Civil (General),ROYAL BANK OF CANADA vs DEMOLEX INC.,YES,2026-12-22,2026-12-24T23:17:58.890007+00:00
 Kelowna Law Courts,149347,Supreme-Supreme Civil (General),"MOSES, Marie Angelique vs MILNER, Thomas Peter",YES,2026-12-22,2026-12-22T23:36:53.695725+00:00
 Kelowna Law Courts,149348,Supreme-Probate,"CAMPBELL, Katharine vs CAMPBELL, Valorie",YES,2026-12-22,2026-12-23T23:36:14.321124+00:00
 Kelowna Law Courts,149349,Supreme-Supreme Civil (General),"MILINAZZO, Anna vs MILINAZZO, Edene",YES,2026-12-22,2026-12-22T23:36:53.695725+00:00
@@ -156,6 +252,8 @@ North Vancouver Provincial Court,2629608,Provincial-Small Claims,HUMMINGBIRD LAN
 North Vancouver Provincial Court,2629609,Provincial-Small Claims,"PARTO, Essan vs LANE11 MOTORS CORPORATION",YES,2026-12-22,2026-12-23T23:36:14.321124+00:00
 North Vancouver Provincial Court,2629610,Provincial-Small Claims,"PRO BUILT HOMES LTD. vs DOE, John",YES,2026-12-22,2026-12-23T23:36:14.321124+00:00
 North Vancouver Provincial Court,2629611,Provincial-Small Claims,SALES & VENUS HEALTH AND BEAUTY LAB INC. vs BMAC TECHNOLOGIES AND CONSULTING INC.,YES,2026-12-22,2026-12-23T23:36:14.321124+00:00
+Penticton Law Courts,52974,Supreme-Probate,"MARSHALL, Kathryn vs HERES, Donnalee",YES,2026-12-22,2026-12-24T23:17:58.890007+00:00
+Penticton Law Courts,52975,Supreme-Probate,"DEERING, Jennifer vs DOELL, Jason",YES,2026-12-22,2026-12-24T23:17:58.890007+00:00
 Penticton Law Courts,52976,Supreme-Probate,"MACHT, Barbara vs MACHT, Suzanne",YES,2026-12-22,2026-12-23T23:36:14.321124+00:00
 Port Coquitlam Law Courts,01008,Supreme-Probate,"BOILEAU, Susan vs BUGDEN, Ricky",YES,2026-12-22,2026-12-22T23:36:53.695725+00:00
 Port Coquitlam Law Courts,01012,Supreme-Supreme Civil (General),"MUNRO, Thomas vs CITY OF PITT MEADOWS",YES,2026-12-22,2026-12-22T23:36:53.695725+00:00
@@ -176,6 +274,7 @@ Richmond Provincial Court,32137,Provincial-Small Claims,MAPLE LEAF DISPOSAL LTD.
 Richmond Provincial Court,32138,Provincial-Small Claims,MAPLE LEAF DISPOSAL LTD. vs WASTE SOLUTIONS CANADA INC.,YES,2026-12-22,2026-12-22T23:36:53.695725+00:00
 Richmond Provincial Court,32139,Provincial-Small Claims,MAPLE LEAF DISPOSAL LTD. vs KUMO SUKIYAKI RESTAURANT CORP.,YES,2026-12-22,2026-12-22T23:36:53.695725+00:00
 Richmond Provincial Court,32140,Provincial-Small Claims,MAPLE LEAF DISPOSAL LTD. vs DISCOUNT CARPET AND FLOORING LTD.,YES,2026-12-22,2026-12-22T23:36:53.695725+00:00
+Richmond Provincial Court,32141,Provincial-Small Claims,EXPRESS LUMPER SOLUTIONS LTD vs LBC MUNDIAL CARGO CORPORATION,YES,2026-12-22,2026-12-24T23:17:58.890007+00:00
 Richmond Provincial Court,32142,Provincial-Small Claims,GALAXY IDP CONSTRUCTION LTD. vs CASA LOMA HOMES LTD.,YES,2026-12-22,2026-12-22T23:36:53.695725+00:00
 Robson Square Provincial Court,2682618,Provincial-Small Claims,PANTHER CREATIVE INC vs ANKH BODY INC.,YES,2026-12-22,2026-12-22T23:36:53.695725+00:00
 Robson Square Provincial Court,2682619,Provincial-Small Claims,"HWANG, Hye vs ACHARYA, Aaron",YES,2026-12-22,2026-12-22T23:36:53.695725+00:00
@@ -223,6 +322,7 @@ Vancouver Law Courts,263824,Supreme-Probate,"LOUIE, James vs LOUIE, Tony",NO,202
 Vancouver Law Courts,263825,Supreme-Probate,"BUCKLAND, Bryan vs BUCKLAND, Wayne",NO,2026-12-22,2026-12-23T23:36:14.321124+00:00
 Vancouver Law Courts,263844,Supreme-Probate,"PUBLIC GUARDIAN AND TRUSTEE OF BC vs CAMPBELL, Julijana",YES,2026-12-22,2026-12-23T23:36:14.321124+00:00
 Vancouver Law Courts,263845,Supreme-Probate,"PUBLIC GUARDIAN AND TRUSTEE OF BC vs CARD, Richard",YES,2026-12-22,2026-12-23T23:36:14.321124+00:00
+Vancouver Law Courts,263846,Supreme-Probate,"PUBLIC GUARDIAN AND TRUSTEE OF BC vs LANDELLS, Lois",YES,2026-12-22,2026-12-24T23:17:58.890007+00:00
 Vancouver Law Courts,263847,Supreme-Probate,"PUBLIC GUARDIAN AND TRUSTEE OF BC vs LUNZMAN, Chester",YES,2026-12-22,2026-12-23T23:36:14.321124+00:00
 Vancouver Law Courts,263848,Supreme-Probate,"PUBLIC GUARDIAN AND TRUSTEE OF BC vs TOYE, Robert",YES,2026-12-22,2026-12-23T23:36:14.321124+00:00
 Vancouver Law Courts,269529,Supreme-Supreme Civil (General),BAILEY HELICOPTERS LTD. vs MCCARTHY TETRAULT LLP,YES,2026-12-22,2026-12-22T23:36:53.695725+00:00
@@ -301,6 +401,7 @@ Abbotsford Law Courts,11033,Supreme-Supreme Civil (General),"CBV COLLECTION SERV
 Abbotsford Law Courts,11034,Supreme-Supreme Civil (General),"HIGHWOOD ENTERPRISES LTD. vs WAISSMANN, Brenda",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
 Abbotsford Law Courts,11039,Supreme-Probate,"KEBEDE, Fanos vs HUBENA, Doni",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
 Anahim Lake Provincial Court,262276,Provincial-Small Claims,"HOMSTOL, Lori vs ALBERT'S REPAIR SERVICE LTD",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
+Campbell River Law Courts,15823,Supreme-Probate,"ANDERSON, Kirsten vs SHRUBSALL, Keith",YES,2026-12-21,2026-12-24T23:17:58.890007+00:00
 Campbell River Law Courts,7955,Provincial-Small Claims,"SURINA, Lisa vs HEATH, Nicole",YES,2026-12-21,2026-12-22T01:03:52.711036+00:00
 Chilliwack Law Courts,28960,Supreme-Probate,"HALBOT, Darlene vs SHAXON, Evelyn",YES,2026-12-21,2026-12-22T01:03:52.711036+00:00
 Chilliwack Law Courts,28961,Supreme-Probate,"HUA, My-Linh vs CHAU, Lien",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
@@ -322,6 +423,8 @@ Kamloops Law Courts,21221,Supreme-Probate,"SERHAN, Connie vs SUTTON, David",YES,
 Kamloops Law Courts,21222,Supreme-Probate,"NORTH, Kim vs DEADMAN, Robert",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
 Kamloops Law Courts,21223,Supreme-Probate,"TRAINOR, Keith vs TRAINOR, Lloyd",YES,2026-12-21,2026-12-23T23:36:14.321124+00:00
 Kamloops Law Courts,66400,Supreme-Supreme Civil (General),"ROGERS, Lorelei vs OFOEGBU, Chibuikem",YES,2026-12-21,2026-12-23T23:36:14.321124+00:00
+Kamloops Law Courts,66404,Supreme-Supreme Civil (General),"CANADIAN IMPERIAL BANK OF COMMERCE vs MELDRUM, Alexandra Iris",YES,2026-12-21,2026-12-24T23:17:58.890007+00:00
+Kamloops Law Courts,66405,Supreme-Supreme Civil (General),"COAST CLAIMS SERVICE LTD. vs SIMLE, Justin",YES,2026-12-21,2026-12-24T23:17:58.890007+00:00
 Kelowna Law Courts,149335,Supreme-Foreclosure,"AMUR CAPITAL INCOME FUND INC. vs HONKE, Walter",YES,2026-12-21,2026-12-22T01:03:52.711036+00:00
 Kelowna Law Courts,149336,Provincial-Small Claims,"MORRIS, Michael vs 355228 BC LTD",YES,2026-12-21,2026-12-22T01:03:52.711036+00:00
 Kelowna Law Courts,149337,Supreme- Enforcement/Legislated Statute,"ASSOCIATED PROPERTY MANAGEMENT (2001) LTD. vs FOORD, Stuart",YES,2026-12-21,2026-12-22T01:03:52.711036+00:00
@@ -404,21 +507,21 @@ Surrey Provincial Court,95862,Provincial-Small Claims,"BRISSETTE, Kristy vs ARMI
 Vancouver Law Courts,260584,Supreme- Enforcement/Legislated Statute,"ESSON, Blair vs COWAN, Jennifer",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
 Vancouver Law Courts,261592,Supreme-Foreclosure,"INSTAFUND MORTGAGE MANAGEMENT CORP. vs MARWAHA, Rashpal",YES,2026-12-21,2026-12-22T01:03:52.711036+00:00
 Vancouver Law Courts,261593,Supreme-Foreclosure,ANTRIM BALANCED MORTGAGE FUND LTD. vs 1587272 B.C. LTD.,YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
-Vancouver Law Courts,263805,Supreme-Probate,"BOLLIVAR, Roy vs BOLLIVAR, Malcolm",NO,2026-12-21,2026-12-22T23:36:53.695725+00:00
-Vancouver Law Courts,263806,Supreme-Probate,"BALUTESCU, Cristina vs BALUTESCU, Dan",NO,2026-12-21,2026-12-22T23:36:53.695725+00:00
-Vancouver Law Courts,263807,Supreme-Probate,"JOHNSON, Jeremey vs JOHNSON, Gina",NO,2026-12-21,2026-12-22T23:36:53.695725+00:00
-Vancouver Law Courts,263808,Supreme-Probate,"VUONG, Lelinh vs VUONG, Hue",NO,2026-12-21,2026-12-22T23:36:53.695725+00:00
-Vancouver Law Courts,263809,Supreme-Probate,"RYAN, Peter vs BALLAN, Luigi",NO,2026-12-21,2026-12-22T23:36:53.695725+00:00
-Vancouver Law Courts,263810,Supreme-Probate,"YEUNG, Francis vs YEUNG, Bing",NO,2026-12-21,2026-12-22T23:36:53.695725+00:00
-Vancouver Law Courts,263811,Supreme-Probate,"MIIDA, Toshiko vs MORI, Kiyoshi",NO,2026-12-21,2026-12-22T23:36:53.695725+00:00
+Vancouver Law Courts,263805,Supreme-Probate,"BOLLIVAR, Roy vs BOLLIVAR, Malcolm",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
+Vancouver Law Courts,263806,Supreme-Probate,"BALUTESCU, Cristina vs BALUTESCU, Dan",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
+Vancouver Law Courts,263807,Supreme-Probate,"JOHNSON, Jeremey vs JOHNSON, Gina",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
+Vancouver Law Courts,263808,Supreme-Probate,"VUONG, Lelinh vs VUONG, Hue",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
+Vancouver Law Courts,263809,Supreme-Probate,"RYAN, Peter vs BALLAN, Luigi",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
+Vancouver Law Courts,263810,Supreme-Probate,"YEUNG, Francis vs YEUNG, Bing",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
+Vancouver Law Courts,263811,Supreme-Probate,"MIIDA, Toshiko vs MORI, Kiyoshi",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
 Vancouver Law Courts,263812,Supreme-Probate,"PEARSON, Jeffrey vs PERCIVAL, Margaret",NO,2026-12-21,2026-12-22T23:36:53.695725+00:00
 Vancouver Law Courts,263813,Supreme-Probate,"TESAN, Bryan vs TESAN, Patricia",NO,2026-12-21,2026-12-22T23:36:53.695725+00:00
 Vancouver Law Courts,263814,Supreme-Probate,"TRUVERA TRUST CORPORATION vs GRAMS, Olga",NO,2026-12-21,2026-12-22T23:36:53.695725+00:00
 Vancouver Law Courts,263815,Supreme-Probate,"BELL, Douglas vs BELL, Barbara",NO,2026-12-21,2026-12-22T23:36:53.695725+00:00
-Vancouver Law Courts,263816,Supreme-Probate,"WALKS, Skye vs WILSON, Heather",NO,2026-12-21,2026-12-22T23:36:53.695725+00:00
-Vancouver Law Courts,263817,Supreme-Probate,"EKKERS, Maudy vs EKKERS, Johan",NO,2026-12-21,2026-12-22T23:36:53.695725+00:00
-Vancouver Law Courts,263818,Supreme-Probate,"YANG, Fu-Chin vs YANG, Lee",NO,2026-12-21,2026-12-22T23:36:53.695725+00:00
-Vancouver Law Courts,263819,Supreme-Probate,"WATSON, Leslie vs COOPER, June",NO,2026-12-21,2026-12-22T23:36:53.695725+00:00
+Vancouver Law Courts,263816,Supreme-Probate,"WALKS, Skye vs WILSON, Heather",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
+Vancouver Law Courts,263817,Supreme-Probate,"EKKERS, Maudy vs EKKERS, Johan",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
+Vancouver Law Courts,263818,Supreme-Probate,"YANG, Fu-Chin vs YANG, Lee",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
+Vancouver Law Courts,263819,Supreme-Probate,"WATSON, Leslie vs COOPER, June",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
 Vancouver Law Courts,269488,Supreme-Supreme Civil (General),"LIU, Wenwen vs MURPHY BATTISTA LLP",YES,2026-12-21,2026-12-22T01:03:52.711036+00:00
 Vancouver Law Courts,269490,Supreme-Supreme Civil (General),"JAROTSKI, Rosalie vs RUDERSDORFER, Terrance",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
 Vancouver Law Courts,269491,Supreme-Supreme Civil (General),"DOSANJH, Sandya vs DEO, Gayan",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
@@ -443,6 +546,18 @@ Vancouver Law Courts,269524,Supreme-Supreme Civil (General),"CMLS FINANCIAL LTD.
 Vancouver Law Courts,269525,Supreme-Supreme Civil (General),ROYAL BANK OF CANADA vs 1414430 B.C. LTD.,YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
 Vancouver Law Courts,269527,Supreme-Supreme Civil (General),JUSTIN FOO CONSULTING LTD. vs WS SCOTT STATION DEVELOPMENT LP,YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
 Vancouver Law Courts,269528,Supreme-Supreme Civil (General),"H., L. vs H., E.",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
+Vancouver Law Courts,269621,Supreme-Supreme Civil (General),"DUMINUCO, Augusto vs BOARD OF EDUCATION OF SCHOOL DISTRICT NO. 36 (SURREY)",YES,2026-12-21,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269622,Supreme-Supreme Civil (General),"ELLIOTT, Debra vs CHOICE PROPERTIES GP INC.",YES,2026-12-21,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269623,Supreme-Supreme Civil (General),"KOWAL, Kristopher vs JO DOES 1-10",YES,2026-12-21,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269624,Supreme-Supreme Civil (General),"LESLIE, Jean vs ABC PROPERTY MANAGEMENT COMPANY",YES,2026-12-21,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269625,Supreme-Supreme Civil (General),"NARAYAN, Shailendra vs CO-OPERATORS LIFE INSURANCE COMPANY",YES,2026-12-21,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269626,Supreme-Supreme Civil (General),"DRIEDGER, Joneen vs XYZ PROPERTY MAINTENANCE COMPANY",YES,2026-12-21,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269627,Supreme-Supreme Civil (General),DAG MASONRY LTD. vs 1093788 B.C. LTD.,YES,2026-12-21,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269628,Supreme-Supreme Civil (General),MARKET ONE MEDIA GROUP INC. vs ELEMENT ONE HYDROGEN AND CRITICAL MINERALS CORP.,YES,2026-12-21,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269629,Supreme-Supreme Civil (General),"BELL, Bethany vs THE BOARD OF EDUCATION OF SCHOOL DISTRICT NO. 62 (SOOKE)",YES,2026-12-21,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269630,Supreme-Supreme Civil (General),"BURRARD PLACE RESIDENTIAL C LIMITED PARTNERSHIP vs RANJBAR, Ashkan",YES,2026-12-21,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269631,Supreme-Supreme Civil (General),"STANDARD BUILDING SUPPLIES LTD. vs KAINTH, Gurdeep",YES,2026-12-21,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269632,Supreme-Supreme Civil (General),"THE OWNERS, STRATA PLAN VIS 1852 vs ESTATE OF BRYAN SCOTT ROGERS",YES,2026-12-21,2026-12-24T23:17:58.890007+00:00
 Vernon Law Courts,54981,Supreme-Probate,"ANDERSON, Patricia vs LEWIS, Arthur",YES,2026-12-21,2026-12-22T01:03:52.711036+00:00
 Vernon Law Courts,59675,Supreme-Supreme Civil (General),"CBV COLLECTION SERVICES LTD. vs FITZPATRICK, Brett",YES,2026-12-21,2026-12-22T01:03:52.711036+00:00
 Vernon Law Courts,59676,Supreme-Supreme Civil (General),"PITTMAN, Jillian vs ANAKA, Stephanie",YES,2026-12-21,2026-12-22T23:36:53.695725+00:00
@@ -503,7 +618,11 @@ New Westminster Law Courts,29020,Supreme-Probate,"HANSON, Carmen vs SHAMRO, Mike
 New Westminster Law Courts,29021,Supreme-Probate,"FUNG, Helena vs FUNG, Sunny",YES,2026-12-18,2026-12-22T23:36:53.695725+00:00
 New Westminster Law Courts,29022,Supreme-Probate,"RAM, Avtar vs RAM, Harbhajan",YES,2026-12-18,2026-12-22T23:36:53.695725+00:00
 New Westminster Law Courts,29023,Supreme-Probate,"NIPP, Leland vs NIPP, Tina",YES,2026-12-18,2026-12-22T23:36:53.695725+00:00
+Penticton Law Courts,52964,Supreme- Enforcement/Legislated Statute,"HENDERSON, Todd vs RUSSENHOLT, Deborah",YES,2026-12-18,2026-12-24T23:17:58.890007+00:00
+Penticton Law Courts,52965,Supreme-Probate,"JACOBSON, Eric vs JACOBSON, Dorothy",YES,2026-12-18,2026-12-24T23:17:58.890007+00:00
+Penticton Law Courts,52966,Supreme-Probate,"ROYLANCE, Randall vs ROYLANCE, Raymond",YES,2026-12-18,2026-12-24T23:17:58.890007+00:00
 Penticton Law Courts,52967,Supreme-Probate,"DAVIDSON, Michele vs KING, Raymond",YES,2026-12-18,2026-12-22T01:03:52.711036+00:00
+Penticton Law Courts,52969,Supreme-Probate,"MACGROTTY, Paul vs MACGROTTY, Veronica",YES,2026-12-18,2026-12-24T23:17:58.890007+00:00
 Port Coquitlam Law Courts,01002,Supreme-Probate,"BLABER, Jason vs BLABER, Carol",YES,2026-12-18,2026-12-22T01:03:52.711036+00:00
 Prince George Law Courts,2667751,Supreme-Probate,"BRANISEL, Holly vs BRANISEL, Leila",YES,2026-12-18,2026-12-22T01:03:52.711036+00:00
 Rossland Law Courts,16804,Supreme-Probate,"ARMISTEAD, Donna vs TETREAULT, Bernice",YES,2026-12-18,2026-12-22T01:03:52.711036+00:00
@@ -549,6 +668,17 @@ Vancouver Law Courts,269575,Supreme-Supreme Civil (General),BENNINGTON FINANCIAL
 Vancouver Law Courts,269576,Supreme-Supreme Civil (General),"THE OWNERS, STRATA PLAN BCS2666 vs ROYAL BANK OF CANADA",YES,2026-12-18,2026-12-23T23:36:14.321124+00:00
 Vancouver Law Courts,269579,Supreme-Supreme Civil (General),"THE OWNERS, STRATA PLAN NW320 vs ORO, Teodorico",YES,2026-12-18,2026-12-23T23:36:14.321124+00:00
 Vancouver Law Courts,269580,Supreme-Supreme Civil (General),"SCARFF, Heather vs WATARI COUNSELLING & SUPPORT SERVICES SOCIETY",YES,2026-12-18,2026-12-23T23:36:14.321124+00:00
+Vancouver Law Courts,269599,Supreme-Supreme Civil (General),"SMITH, Jillianne vs 1089362 B.C. LTD.",YES,2026-12-18,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269600,Supreme-Supreme Civil (General),"DE ST REMY, Dylaina vs FORD MOTOR COMP ANY OF CANADA, LIMITED vs FORD DU CANADA LIMITEE",YES,2026-12-18,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269601,Supreme-Supreme Civil (General),RAYMOND JAMES INVESTMENT COUNSEL LTD. vs BERNARD BLOCK- MISSION GROUP HOMES GP LTD.,YES,2026-12-18,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269602,Supreme-Supreme Civil (General),"MACMILLAN, Jason vs THE CANADA LIFE ASSURANCE COMPANY LA COMPAGNIE D'ASSURANCE DU CANADA SUR LA VIE",YES,2026-12-18,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269603,Supreme-Supreme Civil (General),"THE BANK OF NOVA SCOTIA vs BAHADORANI, Keyvan",YES,2026-12-18,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269604,Supreme-Supreme Civil (General),"THE OWNERS, STRATA PLAN LMS1416 vs FLEMIG, Lisa",YES,2026-12-18,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269605,Supreme-Supreme Civil (General),KWANTLEN POLYTECHNIC UNIVERSITY vs ELLISDON CORPORATION,YES,2026-12-18,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269606,Supreme-Supreme Civil (General),"HOLLANDS, Paul vs NEPTUNE PLUMBING & HEATING LTD.",YES,2026-12-18,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269607,Supreme-Supreme Civil (General),"THE OWNERS, STRATA PLAN VIS 6085 vs EARNSHAW, John",YES,2026-12-18,2026-12-24T23:17:58.890007+00:00
+Vancouver Law Courts,269620,Supreme-Supreme Civil (General),"THE BANK OF NOVA SCOTIA vs CHRISTENSEN, Carla",YES,2026-12-18,2026-12-24T23:17:58.890007+00:00
+Vernon Law Courts,59674,Supreme-Supreme Civil (General),"INGHAM, Ryan vs HIS MAJESTY THE KING IN RIGHT OF THE PROVINCE OF BRITISH COLUMBIA",YES,2026-12-18,2026-12-24T23:17:58.890007+00:00
 Victoria Law Courts,261530,Supreme-Probate,"CHAMPOUX, Marsha vs WOO, Joachim",YES,2026-12-18,2026-12-22T01:03:52.711036+00:00
 Victoria Law Courts,261531,Supreme-Probate,"ARCHER, Sherri vs GUST, Joan",YES,2026-12-18,2026-12-22T01:03:52.711036+00:00
 Victoria Law Courts,261532,Supreme-Probate,"RUSSOW, Theona vs RUSSOW, Joan",YES,2026-12-18,2026-12-22T01:03:52.711036+00:00
@@ -602,6 +732,7 @@ Penticton Law Courts,52959,Supreme-Probate,"RHODES, Katherine vs FLORKO, David N
 Penticton Law Courts,52960,Supreme-Probate,"BOLSTER, Debra vs STATON, Audrey",YES,2026-12-17,2026-12-22T23:36:53.695725+00:00
 Penticton Law Courts,52961,Supreme-Probate,"MARSHALL, Doris vs KORDASS, Gisella",YES,2026-12-17,2026-12-23T23:36:14.321124+00:00
 Penticton Law Courts,52962,Supreme-Probate,"GREEN, Brandan vs BIGELOW, Terrance",YES,2026-12-17,2026-12-22T01:03:52.711036+00:00
+Penticton Law Courts,52963,Supreme-Probate,"SABY, Sharon vs YENDLEY, John",YES,2026-12-17,2026-12-24T23:17:58.890007+00:00
 Port Coquitlam Law Courts,01000,Supreme-Supreme Civil (General),"WALSH, Jennifer vs CENTER POINT MASSAGE THERAPY",YES,2026-12-17,2026-12-18T22:31:11.678577+00:00
 Port Coquitlam Law Courts,21846,Provincial-Small Claims,ACTION MOVERS & CONTENTS INC. vs EVOLVE PROJECTS LTD.,YES,2026-12-17,2026-12-18T22:31:11.678577+00:00
 Port Coquitlam Law Courts,21851,Provincial-Small Claims,"HO YUEN, Jonathan vs YANG, Jerry",YES,2026-12-17,2026-12-18T22:31:11.678577+00:00
@@ -2807,6 +2938,7 @@ Vancouver Law Courts,269058,Supreme-Supreme Civil (General),"647218 B.C. LTD. vs
 Vancouver Law Courts,269059,Supreme-Supreme Civil (General),"GAL-OR, Assaf vs GAL-OR, Etan",YES,2026-12-02,2026-12-08T06:17:34.381953+00:00
 Vancouver Law Courts,269060,Supreme-Supreme Civil (General),"CADITZ, Michael vs VANCOUVER BOARD OF PARKS AND RECREATION",YES,2026-12-02,2026-12-08T06:17:34.381953+00:00
 Vancouver Law Courts,269066,Supreme-Supreme Civil (General),"VANCOUVER CITY SAVINGS CREDIT UNION vs HOWELL-FORRESTER, Paula",YES,2026-12-02,2026-12-05T01:26:38.686285+00:00
+Vancouver Law Courts,269067,Supreme-Supreme Civil (General),"BUTTAR, Rajbir vs JOHEL, Kuldeep",YES,2026-12-02,2026-12-24T23:17:58.890007+00:00
 Vancouver Law Courts,269068,Supreme-Supreme Civil (General),"HIS MAJESTY THE KING IN RIGHT OF CANADA AS REPRESENTED BY THE MINISTER OF NATIONAL REVENUE vs MAIRENA, Hazel",YES,2026-12-02,2026-12-05T01:26:38.686285+00:00
 Vancouver Law Courts,269069,Supreme-Supreme Civil (General),"YU, Jiamei vs WHITEHAVEN SECURITIES INC.",YES,2026-12-02,2026-12-05T01:26:38.686285+00:00
 Vancouver Law Courts,269070,Supreme-Supreme Civil (General),"DOLPHIN, Kevin vs GILL, Laura",YES,2026-12-02,2026-12-05T01:26:38.686285+00:00
@@ -3336,6 +3468,7 @@ Courtenay Law Courts,11111,Supreme-Supreme Civil (General),"vs ROULSTON, Leona",
 Cranbrook Law Courts,34955,Supreme-Probate,"FROLANDER, David vs DUCKWORTH, Regan",YES,2026-11-27,2026-12-01T08:46:17.899277+00:00
 Cranbrook Law Courts,34956,Supreme-Probate,"CLAYDON, Sharon vs DOHERTY, Carole",YES,2026-11-27,2026-12-01T08:46:17.899277+00:00
 Creston Law Courts,34954,Provincial-Small Claims,"REKESZKI, Ildiko vs WALL, Jamie",YES,2026-11-27,2026-12-01T08:46:17.899277+00:00
+Dawson Creek Law Courts,24972,Provincial-Small Claims,"TAYLOR, Cutter vs TORONTO DOMINION BANK",YES,2026-11-27,2026-12-24T23:17:58.890007+00:00
 Duncan Law Courts,16401,Provincial-Small Claims,"CANADIAN TIRE BANK vs WHITE, George",YES,2026-11-27,2026-11-28T01:42:18.930490+00:00
 Duncan Law Courts,16402,Provincial-Small Claims,"CANADIAN TIRE BANK vs JONES, Jeremy Ryan",YES,2026-11-27,2026-12-01T08:46:17.899277+00:00
 Fort St John Law Courts,27589,Provincial-Small Claims,"CANADIAN TIRE BANK vs ROBINSON, Tyler",YES,2026-11-27,2026-11-28T01:42:18.930490+00:00
